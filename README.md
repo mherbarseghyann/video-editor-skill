@@ -80,7 +80,7 @@ Your things stay in your folders: `~/.video-editor` (the toolkit's Python, FFmpe
 ## Licences
 
 - Code and documents: MIT (see `LICENSE`).
-- Sounds: CC0 1.0. Fonts: SIL OFL 1.1. See `skills/video-editor/assets/library/LICENSES.csv`.
+- Sounds: CC0 1.0. Fonts: SIL OFL 1.1. See `skills/video-editor/assets/library/LICENSES.csv` and the licence files next to the fonts.
 - Never bundled: music, licensed fonts, brand assets, FFmpeg. Music comes from you, with a licence record the skill writes for you.
 
 ## Test
