@@ -1,0 +1,14 @@
+Captured from the OpenGameArt page (verbatim field values, HTML stripped)
+Page URL: https://opengameart.org/content/wind-hit-time-morph
+Accessed: 2026-11-24
+Title: Wind, hit, time morph | OpenGameArt.org
+Submitter/author: qubodup
+Posted: Monday, November 22, 2010 - 15:32
+License(s) listed on page: CC0
+  CC0 -> http://creativecommons.org/publicdomain/zero/1.0/
+Attribution instructions: (none given on page)
+Description:
+Motivated by a comment on my swosh sound , I decided to try and morph it myself with audacity. I think the results are pretty cool. 
+ includes original
+Files on page:
+  https://opengameart.org/sites/default/files/qubodup-timehitwind.zip

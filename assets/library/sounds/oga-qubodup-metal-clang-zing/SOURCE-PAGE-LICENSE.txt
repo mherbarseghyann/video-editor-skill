@@ -1,0 +1,13 @@
+Captured from the OpenGameArt page (verbatim field values, HTML stripped)
+Page URL: https://opengameart.org/content/metal-clang-explosions-zing
+Accessed: 2026-11-24
+Title: Metal Clang Explosions Zing | OpenGameArt.org
+Submitter/author: qubodup
+Posted: Sunday, February 5, 2012 - 16:47
+License(s) listed on page: CC0
+  CC0 -> http://creativecommons.org/publicdomain/zero/1.0/
+Attribution instructions: (none given on page)
+Description:
+Made as a showcase of PSIndustrializer , which is a metal sound generator.
+Files on page:
+  https://opengameart.org/sites/default/files/psii-metal-play-set-1.7z

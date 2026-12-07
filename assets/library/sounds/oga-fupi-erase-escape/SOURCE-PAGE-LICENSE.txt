@@ -1,0 +1,13 @@
+Captured from the OpenGameArt page (verbatim field values, HTML stripped)
+Page URL: https://opengameart.org/content/erase-escape
+Accessed: 2026-11-24
+Title: Erase / Escape | OpenGameArt.org
+Submitter/author: Fupi
+Posted: Sunday, October 4, 2020 - 17:15
+License(s) listed on page: CC0
+  CC0 -> http://creativecommons.org/publicdomain/zero/1.0/
+Attribution instructions: (none given on page)
+Description:
+Airy sound that could represent an item or save file being erased, or an enemy escaping.
+Files on page:
+  https://opengameart.org/sites/default/files/erase_0.wav

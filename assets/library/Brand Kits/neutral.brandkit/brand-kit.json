@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "id": "neutral",
+  "version": 1,
+  "name": "Neutral",
+  "colors": {
+    "primary": "#FF5B2E",
+    "secondary": "#2E5BFF",
+    "accent": "#3DD6B5",
+    "background": "#0E0F12",
+    "text": "#F4F1EA"
+  },
+  "fonts": {
+    "display": {
+      "family": "Inter Variable",
+      "file": "assets/fonts/inter-latin-wght.woff2",
+      "weight": 760
+    },
+    "body": {
+      "family": "Inter Variable",
+      "file": "assets/fonts/inter-latin-wght.woff2",
+      "weight": 420
+    },
+    "caption": {
+      "family": "Inter Variable",
+      "file": "assets/fonts/inter-latin-wght.woff2",
+      "weight": 600
+    },
+    "label": {
+      "family": "Martian Mono",
+      "file": "assets/fonts/MartianMono-Variable.ttf",
+      "weight": 500
+    }
+  },
+  "rules": {
+    "surface": "dark",
+    "radius": "soft",
+    "line": "hairline",
+    "tone": "calm, precise"
+  },
+  "notes": "The starter kit of the video-editor skill. Replace it with the brand's own kit (Home \u2192 Brand Kits \u2192 Import)."
+}

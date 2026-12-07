@@ -1,0 +1,18 @@
+name: test
+on:
+  push:
+    branches: [main]
+  pull_request:
+jobs:
+  e2e:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, macos-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Set up (start.sh downloads the pinned FFmpeg when the runner has none)
+        run: skills/video-editor/scripts/start.sh
+      - name: End-to-end test
+        run: tests/e2e.sh

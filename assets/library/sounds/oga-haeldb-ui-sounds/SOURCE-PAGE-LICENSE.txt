@@ -1,0 +1,14 @@
+Captured from the OpenGameArt page (verbatim field values, HTML stripped)
+Page URL: https://opengameart.org/content/ui-sounds-0
+Accessed: 2026-11-24
+Title: UI Sounds | OpenGameArt.org
+Submitter/author: HaelDB
+Posted: Thursday, January 21, 2021 - 03:51
+License(s) listed on page: CC0
+  CC0 -> http://creativecommons.org/publicdomain/zero/1.0/
+Attribution instructions: (none given on page)
+Description:
+Just a small package of UI sounds. Error, Accept, Notification, Attention. etc. 
+ Nothing too fancy.
+Files on page:
+  https://opengameart.org/sites/default/files/ui_sounds.zip

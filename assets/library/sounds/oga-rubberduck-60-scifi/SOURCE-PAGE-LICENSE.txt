@@ -1,0 +1,13 @@
+Captured from the OpenGameArt page (verbatim field values, HTML stripped)
+Page URL: https://opengameart.org/content/60-cc0-sci-fi-sfx
+Accessed: 2026-11-24
+Title: 60 CC0 Sci-Fi SFX | OpenGameArt.org
+Submitter/author: rubberduck
+Posted: Tuesday, June 11, 2019 - 10:49
+License(s) listed on page: CC0
+  CC0 -> http://creativecommons.org/publicdomain/zero/1.0/
+Attribution instructions: (none given on page)
+Description:
+I made some sfx again, 22 sfx with 2 - 3 variations, in total 60
+Files on page:
+  https://opengameart.org/sites/default/files/60-sci-fi-sfx_0.zip

@@ -1,0 +1,20 @@
+Captured from the OpenGameArt page (verbatim field values, HTML stripped)
+Page URL: https://opengameart.org/content/7-assorted-sound-effects-menu-level-up
+Accessed: 2026-11-24
+Title: 7 Assorted Sound Effects (Menu, Level Up) | OpenGameArt.org
+Submitter/author: Joth
+Posted: Thursday, April 18, 2019 - 09:17
+License(s) listed on page: CC0
+  CC0 -> http://creativecommons.org/publicdomain/zero/1.0/
+Attribution instructions: (none given on page)
+Description:
+Had these in an old file so I thought I'd share.  In order of the preview: 
+ 1. Level Up 
+ 2. Ability Learn (could probably be used for level up sound also) 
+ 3. Item Pickup 
+ 4. Transition (between loading screens or something?) 
+ 5. Menu Confirm 
+ 6. Menu Navigate 
+ 7. Menu Error/Denied
+Files on page:
+  https://opengameart.org/sites/default/files/UISoundEffects.zip

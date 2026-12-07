@@ -1,0 +1,25 @@
+Wikimedia Commons file description page, captured 2026-11-24
+Page: https://commons.wikimedia.org/wiki/File:Typing_-_Model_F_122_1984.ogg
+File URL: https://upload.wikimedia.org/wikipedia/commons/4/4f/Typing_-_Model_F_122_1984.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+Author/Artist: Raymangold22
+Credit/Source: Own work
+License (machine-readable): CC0 http://creativecommons.org/publicdomain/zero/1.0/deed.en
+Usage terms: Creative Commons Zero, Public Domain Dedication
+Attribution required (machine-readable): false
+SHA-256: 12476e69823fd7d41ec985e3f8378a22e1eb11e88ff1416710e64bf5122ceb43
+
+--- Verbatim page wikitext ---
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=The sound of an IBM Model F 122 keyboard typing, manufactured in 1984. The spacebar on this unit is broken causing it to be slightly more noisy than usual.}}
+|date=2016-11-19
+|source={{own}}
+|author=[[User:Raymangold22|Raymangold22]]
+|permission=
+|other versions=
+}}
+
+=={{int:license-header}}==
+{{self|cc-zero}}
+
+[[Category:IBM Model F Keyboard]]

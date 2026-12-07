@@ -1,0 +1,20 @@
+Captured from the OpenGameArt page (verbatim field values, HTML stripped)
+Page URL: https://opengameart.org/content/keyboard-soundpack-1-typing-and-single-keystrokes
+Accessed: 2026-11-24
+Title: Keyboard Soundpack #1 [Typing and Single Keystrokes] | OpenGameArt.org
+Submitter/author: unicaegames
+Posted: Friday, February 12, 2021 - 11:34
+License(s) listed on page: CC0
+  CC0 -> http://creativecommons.org/publicdomain/zero/1.0/
+Attribution instructions: (none given on page)
+Description:
+This pack includes 10 human typing sounds in different velocities, 7 generated sounds in different speeds and 32 single keypress sounds. Perfect for typewriter effects and in-game dialogue. 
+ Keyboard used: Cherry KC 1000 Recorded with: Shure SM7B Post-processed with: Izotope Neutron 2 
+ Free to use however you like. 
+ If you really like the asset though, consider supporting me via Patreon . 
+   
+ 27/01/2026 Update from the creator: 
+ Thank you to everyone of the thousands who downloaded this little pack I made on a whim years ago. 
+ I finally fixed the broken Patreon link in the description, and updated it in the readme, which sadly also reset the download count.
+Files on page:
+  https://opengameart.org/sites/default/files/unicae_games_keyboard_soundpack_1_0.zip

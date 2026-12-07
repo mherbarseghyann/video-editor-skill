@@ -1,0 +1,18 @@
+Captured from the OpenGameArt page (verbatim field values, HTML stripped)
+Page URL: https://opengameart.org/content/clock-wind-sounds
+Accessed: 2026-11-24
+Title: Clock Wind Sounds | OpenGameArt.org
+Submitter/author: BMacZero
+Posted: Sunday, October 4, 2020 - 17:40
+License(s) listed on page: CC0
+  CC0 -> http://creativecommons.org/publicdomain/zero/1.0/
+Attribution instructions: (none given on page)
+Description:
+A few sounds of winding a small clock.
+Files on page:
+  https://opengameart.org/sites/default/files/singlewind3.wav
+  https://opengameart.org/sites/default/files/singlewind2.wav
+  https://opengameart.org/sites/default/files/singlewind1.wav
+  https://opengameart.org/sites/default/files/multiwind2.wav
+  https://opengameart.org/sites/default/files/multiwind1.wav
+  https://opengameart.org/sites/default/files/tickloop-amp.wav

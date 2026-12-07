@@ -1,0 +1,8 @@
+{
+  "name": "video-editor",
+  "version": "1.0.0",
+  "description": "A video editor and motion designer for Claude Code: watches your footage, brainstorms three directions, and renders a finished, measured video with beat cuts, animated words, sound effects and mastered sound. No editing app needed.",
+  "author": { "name": "mherbarseghyann" },
+  "license": "MIT",
+  "skills": "./skills/"
+}

@@ -1,0 +1,21 @@
+Captured from the OpenGameArt page (verbatim field values, HTML stripped)
+Page URL: https://opengameart.org/content/mechanical-sounds
+Accessed: 2026-11-24
+Title: Mechanical Sounds | OpenGameArt.org
+Submitter/author: BMacZero
+Posted: Sunday, October 4, 2020 - 18:28
+License(s) listed on page: CC0
+  CC0 -> http://creativecommons.org/publicdomain/zero/1.0/
+Attribution instructions: (none given on page)
+Description:
+A small collection of mechanical impacts, ratchets, etc.
+Files on page:
+  https://opengameart.org/sites/default/files/clank1.wav
+  https://opengameart.org/sites/default/files/lightclunk1.wav
+  https://opengameart.org/sites/default/files/lightclunk2.wav
+  https://opengameart.org/sites/default/files/rattle1.wav
+  https://opengameart.org/sites/default/files/squeakyclick1.wav
+  https://opengameart.org/sites/default/files/squeakyclick2.wav
+  https://opengameart.org/sites/default/files/mechanical1.wav
+  https://opengameart.org/sites/default/files/mechanical2.wav
+  https://opengameart.org/sites/default/files/typewriter.wav

@@ -1,0 +1,14 @@
+Captured from the OpenGameArt page (verbatim field values, HTML stripped)
+Page URL: https://opengameart.org/content/50-cc0-sci-fi-sfx
+Accessed: 2026-11-24
+Title: 50 CC0 Sci-Fi SFX | OpenGameArt.org
+Submitter/author: rubberduck
+Posted: Tuesday, July 17, 2018 - 23:25
+License(s) listed on page: CC0
+  CC0 -> http://creativecommons.org/publicdomain/zero/1.0/
+Attribution instructions: (none given on page)
+Description:
+I created 50 sci-fi sfx including 
+ 3x beeps 2x explosions 5x loops 12x misc 6x retro beeps 1x retro explosion 2x retro laser 1x rocket 2x shoot 2x teleport 9x "terminal sounds" 5x weird
+Files on page:
+  https://opengameart.org/sites/default/files/sci-fi-sfx.zip

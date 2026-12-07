@@ -1,0 +1,15 @@
+Captured from the OpenGameArt page (verbatim field values, HTML stripped)
+Page URL: https://opengameart.org/content/power-up-sound-effects
+Accessed: 2026-11-24
+Title: Power-Up Sound Effects | OpenGameArt.org
+Submitter/author: Spring Spring
+Posted: Saturday, December 28, 2024 - 15:01
+License(s) listed on page: CC0
+  CC0 -> http://creativecommons.org/publicdomain/zero/1.0/
+Attribution instructions: (none given on page)
+Description:
+What the title says. 3 slightly different versions.
+Files on page:
+  https://opengameart.org/sites/default/files/power_up_sound_v1_0.ogg
+  https://opengameart.org/sites/default/files/power_up_sound_v2_0.ogg
+  https://opengameart.org/sites/default/files/power_up_sound_v3_0.ogg

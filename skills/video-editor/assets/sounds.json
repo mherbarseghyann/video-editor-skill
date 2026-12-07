@@ -1,0 +1,280 @@
+{
+ "about": "Named sounds for vstk sfx. Files are relative to the Studio folder's Library/sounds (all CC0). level = loudness of the loudest 20 ms in dBFS RMS: small UI sounds about -24, motion -23, hits -19 (they sit under a voice). hp = high-pass in Hz: nothing under ~160 Hz, so no effect sounds like breath on the microphone. reverse: played backwards (a riser that ends on the cue). Choices marked client came from a client's own picks in our films.",
+ "sounds": {
+  "pop": {
+   "layers": [
+    [
+     "oga-rubberduck-100-sfx/plop_01.ogg",
+     0,
+     160
+    ]
+   ],
+   "level": -24,
+   "use": "text or an object appears"
+  },
+  "pop2": {
+   "layers": [
+    [
+     "oga-rubberduck-100-sfx/plop_02.ogg",
+     0,
+     160
+    ]
+   ],
+   "level": -24,
+   "use": "variation of pop"
+  },
+  "tick": {
+   "layers": [
+    [
+     "kenney-interface-sounds/Audio/tick_002.ogg",
+     0,
+     300
+    ]
+   ],
+   "level": -25,
+   "use": "a line of text lands (one per line, not per word)"
+  },
+  "tick2": {
+   "layers": [
+    [
+     "kenney-interface-sounds/Audio/tick_004.ogg",
+     0,
+     300
+    ]
+   ],
+   "level": -25,
+   "use": "variation of tick"
+  },
+  "click": {
+   "layers": [
+    [
+     "kenney-interface-sounds/Audio/click_003.ogg",
+     0,
+     200
+    ],
+    [
+     "kenney-interface-sounds/Audio/select_001.ogg",
+     -6,
+     200
+    ]
+   ],
+   "level": -24,
+   "use": "a button press, a selection"
+  },
+  "count": {
+   "layers": [
+    [
+     "oga-qubodup-click-ui-menu/click-ui/click-negative2-stereo.wav",
+     0,
+     300
+    ]
+   ],
+   "level": -24,
+   "use": "digits, counters (client)"
+  },
+  "count_b": {
+   "layers": [
+    [
+     "oga-qubodup-click-ui-menu/click-ui/click-negative-stereo.wav",
+     0,
+     300
+    ]
+   ],
+   "level": -24,
+   "use": "variation of count"
+  },
+  "count_c": {
+   "layers": [
+    [
+     "oga-qubodup-click-ui-menu/click-ui/click-click-stereo.wav",
+     0,
+     300
+    ]
+   ],
+   "level": -25,
+   "use": "variation of count"
+  },
+  "bong": {
+   "layers": [
+    [
+     "kenney-interface-sounds/Audio/bong_001.ogg",
+     0,
+     160
+    ]
+   ],
+   "level": -21,
+   "use": "a number or result lands (client)"
+  },
+  "pickup": {
+   "layers": [
+    [
+     "oga-joth-7-assorted-ui/Item Pickup.mp3",
+     0,
+     200
+    ]
+   ],
+   "level": -22,
+   "use": "a card or object appears (client)"
+  },
+  "confirm": {
+   "layers": [
+    [
+     "kenney-interface-sounds/Audio/confirmation_001.ogg",
+     0,
+     200
+    ]
+   ],
+   "level": -22,
+   "use": "sent, done, the logo lands (client)"
+  },
+  "impact": {
+   "layers": [
+    [
+     "kenney-impact-sounds/Audio/impactPunch_heavy_001.ogg",
+     0,
+     170
+    ],
+    [
+     "kenney-impact-sounds/Audio/impactMetal_light_001.ogg",
+     -5,
+     300
+    ],
+    [
+     "kenney-interface-sounds/Audio/tick_002.ogg",
+     -8,
+     300
+    ]
+   ],
+   "level": -19,
+   "use": "the one big word or reveal"
+  },
+  "whoosh": {
+   "layers": [
+    [
+     "oga-qubodup-bamboo-swooshes/swosh-19.flac",
+     0,
+     260
+    ]
+   ],
+   "level": -23,
+   "use": "a whip or something that flies (peak on the fastest frame)"
+  },
+  "swish": {
+   "layers": [
+    [
+     "oga-qubodup-bamboo-swooshes/swosh-15.flac",
+     0,
+     260
+    ]
+   ],
+   "level": -24,
+   "use": "a light move"
+  },
+  "swish2": {
+   "layers": [
+    [
+     "oga-qubodup-bamboo-swooshes/swosh-22.flac",
+     0,
+     260
+    ]
+   ],
+   "level": -24,
+   "use": "variation of swish"
+  },
+  "riser": {
+   "layers": [
+    [
+     "oga-qubodup-bamboo-swooshes/swosh-24.flac",
+     0,
+     260,
+     true
+    ]
+   ],
+   "level": -23,
+   "end": true,
+   "use": "into the big cut (the cue is where it ends)"
+  },
+  "paper": {
+   "layers": [
+    [
+     "oga-rubberduck-100-sfx/paper_01.ogg",
+     0,
+     200
+    ]
+   ],
+   "level": -24,
+   "use": "a print, a card, a page"
+  },
+  "key": {
+   "layers": [
+    [
+     "oga-unicaegames-keyboard-1/Single Keys/keypress-003.wav",
+     0,
+     250
+    ]
+   ],
+   "level": -26,
+   "use": "typing (rotates through the key family)"
+  },
+  "snap": {
+   "layers": [
+    [
+     "kenney-interface-sounds/Audio/drop_002.ogg",
+     0,
+     200
+    ]
+   ],
+   "level": -24,
+   "use": "something lands from a side (the settle verb)"
+  },
+  "air": {
+   "layers": [
+    [
+     "oga-qubodup-bamboo-swooshes/swosh-15.flac",
+     0,
+     260
+    ]
+   ],
+   "level": -25,
+   "use": "a reveal by a moving edge (wipe, erase)"
+  },
+  "type": {
+   "layers": [
+    [
+     "oga-unicaegames-keyboard-1/Single Keys/keypress-009.wav",
+     0,
+     250
+    ]
+   ],
+   "level": -26,
+   "use": "the type verb's key sound"
+  }
+ },
+ "families": {
+  "count": [
+   "count",
+   "count_b",
+   "count",
+   "count_c"
+  ],
+  "tick": [
+   "tick",
+   "tick2"
+  ],
+  "pop": [
+   "pop",
+   "pop2"
+  ],
+  "swish": [
+   "swish",
+   "swish2"
+  ],
+  "key": [
+   "key"
+  ],
+  "type": [
+   "type",
+   "key"
+  ]
+ }
+}

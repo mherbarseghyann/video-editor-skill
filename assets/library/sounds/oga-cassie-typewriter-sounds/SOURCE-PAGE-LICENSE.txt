@@ -1,0 +1,20 @@
+Captured from the OpenGameArt page (verbatim field values, HTML stripped)
+Page URL: https://opengameart.org/content/typewriter-sounds
+Accessed: 2026-11-24
+Title: Typewriter sounds | OpenGameArt.org
+Submitter/author: Cassie-OrbitGames
+Posted: Saturday, September 6, 2025 - 06:22
+License(s) listed on page: CC0
+  CC0 -> http://creativecommons.org/publicdomain/zero/1.0/
+Attribution instructions: (none given on page)
+Description:
+Recorded these on my phone for one of my games
+Files on page:
+  https://opengameart.org/sites/default/files/typewriter1.wav
+  https://opengameart.org/sites/default/files/typewriter2.wav
+  https://opengameart.org/sites/default/files/typewriter3.wav
+  https://opengameart.org/sites/default/files/typewriter4.wav
+  https://opengameart.org/sites/default/files/typewriter5.wav
+  https://opengameart.org/sites/default/files/typewriter6.wav
+  https://opengameart.org/sites/default/files/typewriter7.wav
+  https://opengameart.org/sites/default/files/typewriter8.wav

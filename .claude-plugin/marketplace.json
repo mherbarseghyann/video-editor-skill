@@ -1,0 +1,7 @@
+{
+  "name": "video-editor",
+  "owner": { "name": "mherbarseghyann" },
+  "plugins": [
+    { "name": "video-editor", "source": "./", "description": "Turn footage into a finished video: /video-editor start | create | qa | export | help" }
+  ]
+}
