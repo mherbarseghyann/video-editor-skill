@@ -7,6 +7,7 @@
   vstk sheet FILE OUT.jpg [--every 1] [--start S --end S]   a labelled contact sheet (to read footage)
   vstk subs FILE.srt|.vtt [--edit EDIT [--write] [--words 4]]   subtitle cues; with --edit, subtitle lines per act
   vstk pauses FILE [--min 0.2]                  speech segments and pauses (to time subtitle lines)
+  vstk photos OUT.jpg FILE...                   photos side by side, labelled (to read a folder of photos)
   vstk still FILE OUT.png --at S                one full-size frame (of a source, or of the render)
   vstk ocr VIDEO [--every 0.25] [--region x0,y0,x1,y1] [--lang en-US]   burned-in subtitles (macOS only)
   vstk beats MUSIC                              tempo, first beat, drops, silences, final hit
@@ -44,6 +45,7 @@ def main(argv=None):
     c = sub.add_parser('sheet'); c.add_argument('file'); c.add_argument('out'); c.add_argument('--every', type=float, default=1.0); c.add_argument('--start', type=float, default=0.0); c.add_argument('--end', type=float)
     c = sub.add_parser('subs'); c.add_argument('file'); c.add_argument('--edit'); c.add_argument('--write', action='store_true'); c.add_argument('--words', type=int, default=4)
     c = sub.add_parser('pauses'); c.add_argument('file'); c.add_argument('--min', type=float, default=0.2)
+    c = sub.add_parser('photos'); c.add_argument('out'); c.add_argument('files', nargs='+')
     c = sub.add_parser('still'); c.add_argument('file'); c.add_argument('out'); c.add_argument('--at', type=float, required=True)
     c = sub.add_parser('ocr'); c.add_argument('video'); c.add_argument('--every', type=float, default=0.25); c.add_argument('--region', default='0,0.55,1,0.95'); c.add_argument('--lang', default='en-US')
     c = sub.add_parser('beats'); c.add_argument('music')
@@ -92,6 +94,9 @@ def main(argv=None):
         if a.cmd == 'pauses':
             from .media import pauses
             out(pauses(a.file, a.min))
+        if a.cmd == 'photos':
+            from .media import photos
+            out(photos(a.out, a.files))
         if a.cmd == 'still':
             from .common import ff
             os.makedirs(os.path.dirname(os.path.abspath(a.out)), exist_ok=True)
@@ -147,6 +152,9 @@ def main(argv=None):
             out(deliver(edit, a.video, a.label, a.qa))
     except VstkError as e:
         out({'ok': False, 'error': str(e)}, 2)
+    except Exception as e:  # an unexpected failure still answers in JSON, with the cause
+        import traceback
+        out({'ok': False, 'error': f'{type(e).__name__}: {e}', 'where': traceback.format_exc().strip().splitlines()[-3:]}, 2)
 
 
 if __name__ == '__main__':

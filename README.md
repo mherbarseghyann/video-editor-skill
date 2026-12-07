@@ -71,7 +71,7 @@ On Linux, HDR conversion uses FFmpeg, and subtitles come from a `.srt` or `.vtt`
 | `skills/video-editor/templates/` | edit plan, QA report, music licence record |
 | `skills/video-editor/scripts/vstk/` | the toolkit (Python, numpy, Pillow, FFmpeg) |
 | `skills/video-editor/scripts/start.sh` | setup and repair |
-| `assets/library/` | 30 CC0 sound packs, a neutral brand kit with OFL fonts, `LICENSES.csv` |
+| `skills/video-editor/assets/library/` | 30 CC0 sound packs, a neutral brand kit with OFL fonts, `LICENSES.csv` |
 | `tests/` | the end-to-end test (synthetic footage and music) |
 
 Your things stay in your folders: `~/.video-editor` (the toolkit's Python, FFmpeg, config) and one workspace per film
@@ -80,7 +80,7 @@ Your things stay in your folders: `~/.video-editor` (the toolkit's Python, FFmpe
 ## Licences
 
 - Code and documents: MIT (see `LICENSE`).
-- Sounds: CC0 1.0. Fonts: SIL OFL 1.1. See `assets/library/LICENSES.csv`.
+- Sounds: CC0 1.0. Fonts: SIL OFL 1.1. See `skills/video-editor/assets/library/LICENSES.csv`.
 - Never bundled: music, licensed fonts, brand assets, FFmpeg. Music comes from you, with a licence record the skill writes for you.
 
 ## Test

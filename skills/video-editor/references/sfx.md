@@ -2,7 +2,7 @@
 
 The palette, how to choose, how vstk places and levels each effect.
 
-## The palette (assets/sounds.json; files in the repository's assets/library/sounds, all CC0)
+## The palette (assets/sounds.json; files in the skill's assets/library/sounds, all CC0)
 
 | Name | Use |
 |---|---|

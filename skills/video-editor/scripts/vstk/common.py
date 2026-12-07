@@ -13,8 +13,7 @@ HOME = os.path.expanduser('~')
 VE_HOME = os.environ.get('VIDEO_EDITOR_HOME', os.path.join(HOME, '.video-editor'))  # venv, compiled tools, config
 CONFIG = os.path.join(VE_HOME, 'config.json')
 SKILL_DIR = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..'))
-REPO_DIR = os.path.normpath(os.path.join(SKILL_DIR, '..', '..'))
-LIBRARY = os.path.join(REPO_DIR, 'assets', 'library')  # CC0 sounds, OFL fonts, the neutral brand kit (LICENSES.csv)
+LIBRARY = os.path.join(SKILL_DIR, 'assets', 'library')  # CC0 sounds, OFL fonts, the neutral brand kit (LICENSES.csv)
 
 
 class VstkError(Exception):

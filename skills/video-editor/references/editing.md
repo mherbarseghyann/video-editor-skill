@@ -16,7 +16,7 @@ How to turn footage into a cut. The cut lives in edit.json (see edit-format.md).
    - `vstk subs ref.srt --edit edit.json --write` turns the subtitle file into subtitle lines per act, through `speech.keep`.
      Line times inside a cue are shared out by characters: check them against `vstk pauses` and a few frames.
    - A subtitled copy of the video is a timing reference: a contact sheet of it shows when each line appears.
-6. Photos: tile them to read them (several on one sheet); look for the same moment under two names (a burst, a copy). It counts as a repeat.
+6. Photos: `vstk photos out/sheets/photos.jpg footage/*.jpg` puts them side by side, labelled; look for the same moment under two names (a burst, a copy). It counts as a repeat.
 7. Read UI text and measure crops on a full-size frame: `vstk still clip.mp4 out/still.png --at 12.5`.
 
 ## Hard rules (vstk check fails on these)

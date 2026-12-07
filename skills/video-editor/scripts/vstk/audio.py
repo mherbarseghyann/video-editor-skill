@@ -256,7 +256,7 @@ def sfx(edit, palette=None):
         for s in music_segments(edit):
             a = int(round(max(0, s['film0']) * SR)); b = int(round(s['film1'] * SR)); t0 = s['track0'] + max(0, -s['film0'])
             seg = _pcm(edit.p(m['file']), t0=t0, dur=(b - a) / SR)[: b - a]
-            mus[a:a + len(seg)] += _edges(seg, s['film0'] > 0, True) * vol
+            mus[a:a + len(seg)] += _edges(seg, True, True) * vol  # a 4 ms fade even at film 0: a step there overshoots after encoding
         fo = int(float(m.get('fadeOut', 0.5)) * SR)
         if fo:
             mus[-fo:] *= np.linspace(1, 0, fo)[:, None]

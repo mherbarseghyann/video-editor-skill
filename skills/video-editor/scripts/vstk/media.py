@@ -43,8 +43,7 @@ def probe(path):
         num, den = (v.get('avg_frame_rate') or '0/1').split('/')
         out.update(width=w, height=h, fps=round(float(num) / float(den or 1), 3) if float(den or 1) else 0, codec=v.get('codec_name'),
                    hdr=HDR_TRANSFERS.get(v.get('color_transfer', ''), None), pix_fmt=v.get('pix_fmt'), rotation=rot)
-    if a:
-        out['audio'] = {'codec': a.get('codec_name'), 'channels': a.get('channels'), 'rate': int(a.get('sample_rate', 0))}
+    out['audio'] = {'codec': a.get('codec_name'), 'channels': a.get('channels'), 'rate': int(a.get('sample_rate', 0))} if a else None
     return out
 
 
@@ -94,6 +93,8 @@ def sdr(src, dst, bitrate=28_000_000):
 
 def sheet(path, out, every=1.0, width=240, cols=8, start=0.0, end=None):
     """A contact sheet with a time label on each frame: the way to read footage."""
+    if os.path.splitext(path)[1].lower() in PHOTO:
+        raise VstkError(f'{os.path.basename(path)} is a photo: use vstk photos OUT.jpg FILE... to see photos side by side')
     info = probe(path)
     dur = info.get('duration') or 0
     end = min(end or dur, dur)
@@ -111,6 +112,27 @@ def sheet(path, out, every=1.0, width=240, cols=8, start=0.0, end=None):
         s.paste(im, ((i % cols) * (tw + 4), (i // cols) * (th + 4)))
     os.makedirs(os.path.dirname(os.path.abspath(out)), exist_ok=True); s.save(out, quality=88)
     return {'file': out, 'frames': len(thumbs), 'every': every}
+
+
+def photos(out, files, width=300, cols=6):
+    """Photos side by side, each labelled with its file name: the way to read a folder of photos."""
+    from PIL import ImageOps
+    thumbs = []
+    for p in files:
+        try:
+            im = ImageOps.exif_transpose(Image.open(p)).convert('RGB')
+        except Exception as e:
+            raise VstkError(f'cannot read {p}: {e} (HEIC: convert it to JPEG first, for example with sips -s format jpeg on a Mac)')
+        im.thumbnail((width, width)); t = Image.new('RGB', (width, width), (24, 24, 24)); t.paste(im, ((width - im.width) // 2, (width - im.height) // 2))
+        d = ImageDraw.Draw(t); label = os.path.basename(p)[-34:]
+        d.rectangle((0, 0, 6 * len(label) + 6, 14), fill=(0, 0, 0)); d.text((3, 1), label, fill=(255, 255, 255)); thumbs.append(t)
+    if not thumbs:
+        raise VstkError('give at least one photo')
+    rows = (len(thumbs) + cols - 1) // cols; s = Image.new('RGB', (cols * (width + 4), rows * (width + 4)), (12, 12, 12))
+    for i, t in enumerate(thumbs):
+        s.paste(t, ((i % cols) * (width + 4), (i // cols) * (width + 4)))
+    os.makedirs(os.path.dirname(os.path.abspath(out)), exist_ok=True); s.save(out, quality=88)
+    return {'file': out, 'photos': len(thumbs)}
 
 
 # ---------- subtitles: SRT / VTT files, or burned-in text read from a video ----------

@@ -69,10 +69,10 @@ def deliver(edit, video, label=None, qa_json=None):
         L = qa.get('loudness', {})
         lines += ['## QA (measured by vstk qa on this file)', '', f'- Loudness {L.get("LUFS")} LUFS, true peak {L.get("truePeak_dBTP")} dBTP.',
                   *[f'- Open {i["severity"]}-fix item: {i["text"]}' for i in qa.get('issues', [])], *([] if qa.get('issues') else ['- No measured issues.']), '']
-    lines += ['## Before publishing', '', *[f'- [ ] {x}' for x in edit.d.get('beforePublishing', [])],
-              '- [ ] Consent from every recognisable person (a parent or guardian for children).',
-              '- [ ] Facts, names and numbers checked against the source.',
-              '- [ ] Watched once on a phone with sound on.', '']
+    own_items = edit.d.get('beforePublishing', []); low = ' '.join(own_items).lower()
+    general = [('consent', 'Consent from every recognisable person (a parent or guardian for children).'),
+               ('fact', 'Facts, names and numbers checked against the source.'), ('phone', 'Watched once on a phone with sound on.')]
+    lines += ['## Before publishing', '', *[f'- [ ] {x}' for x in own_items], *[f'- [ ] {t}' for k, t in general if k not in low], '']
     # one README per delivered file (kept), and README.md = the latest delivery
     own = dst[:-4] + '.md'
     for path in (own, os.path.join(dd, 'README.md')):

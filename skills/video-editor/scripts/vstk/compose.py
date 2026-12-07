@@ -283,7 +283,7 @@ class Compositor:
 
     def head(self, fr, kind):
         if kind == 'flash':
-            for i, w in enumerate([0.4, 0.2, 0.08]):
+            for i, w in enumerate([0.35, 0.18, 0.07]):  # a soft lift: at most a 35 % white mix
                 if i < len(fr):
                     fr[i] = (fr[i].astype(np.float32) * (1 - w) + 255 * w).astype(np.uint8)
         elif kind == 'wipe':

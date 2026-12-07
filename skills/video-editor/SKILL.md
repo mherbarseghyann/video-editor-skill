@@ -60,7 +60,7 @@ Ask only for what is missing: purpose, format, length, music, brand. Format: wha
 TikTok and Shorts, 16:9 for YouTube and LinkedIn video. Brand: the person's kit (references/brand-kit.md), else "neutral".
 
 **2. Watch.** `$VSTK sheet <clip> out/sheets/<clip>.jpg --every 1` for every clip, and read every sheet; denser sheets for key
-moments; `$VSTK still <clip> out/still.png --at S` to read details. Write LOG.md (source, in–out, what happens, why it is good).
+moments; photos: `$VSTK photos out/sheets/photos.jpg footage/*.jpg`; `$VSTK still <clip> out/still.png --at S` to read details. Write LOG.md (source, in–out, what happens, why it is good).
 Name the kind of footage (creative-direction.md "Kinds of footage"). For speech: `$VSTK pauses <clip>`, and the words with film times.
 For music: `$VSTK beats music/track.mp3`; write music/SOURCE.md from templates/MUSIC-SOURCE.md with the person's details.
 
