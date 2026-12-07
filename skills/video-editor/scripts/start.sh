@@ -33,7 +33,7 @@ python3 -c 'import sys;sys.exit(0 if sys.version_info>=(3,9) else 1)' || fail_ou
 if [ ! -x "$VE_HOME/venv/bin/python3" ]; then python3 -m venv "$VE_HOME/venv" >>"$LOG" 2>&1 || fail_out python "could not make $VE_HOME/venv (Linux: sudo apt install python3-venv)"; fi
 PY="$VE_HOME/venv/bin/python3"
 "$PY" -c "import numpy, PIL" 2>/dev/null || {
-  echo "installing numpy and pillow into $VE_HOME/venv…"
+  echo "installing numpy and pillow into $VE_HOME/venv..."
   "$PY" -m pip install --quiet --upgrade pip numpy pillow >>"$LOG" 2>&1 || fail_out python "pip install numpy pillow failed (see $LOG)"; }
 step python true "$("$PY" -c 'import sys,numpy,PIL;print(sys.version.split()[0], "numpy", numpy.__version__, "pillow", PIL.__version__)')"
 
@@ -53,13 +53,13 @@ if [ -z "$FF" ] || [ -z "$FP" ]; then
   esac
   T="$VE_HOME/tools"; mkdir -p "$T"
   if [ -z "$FF" ]; then
-    echo "downloading FFmpeg 6.1.1 ($K, about 25 MB) into $T…"
+    echo "downloading FFmpeg 6.1.1 ($K, about 25 MB) into $T..."
     curl -fsSL -o "$T/ffmpeg.gz" "https://github.com/eugeneware/ffmpeg-static/releases/download/b6.1.1/ffmpeg-$K.gz" >>"$LOG" 2>&1 || fail_out ffmpeg "could not download FFmpeg. Install it with: $HINT"
     [ "$(sha "$T/ffmpeg.gz")" = "$FSUM" ] || { rm -f "$T/ffmpeg.gz"; fail_out ffmpeg "the FFmpeg download does not match its SHA-256"; }
     gunzip -f "$T/ffmpeg.gz" && chmod +x "$T/ffmpeg"; FF="$T/ffmpeg"
   fi
   if [ -z "$FP" ]; then
-    echo "downloading ffprobe (the ffprobe-static package, about 130 MB, once) into $T…"
+    echo "downloading ffprobe (the ffprobe-static package, about 130 MB, once) into $T..."
     curl -fsSL -o "$T/ffprobe.tgz" "https://registry.npmjs.org/ffprobe-static/-/ffprobe-static-3.1.0.tgz" >>"$LOG" 2>&1 || fail_out ffmpeg "could not download ffprobe. Install FFmpeg with: $HINT"
     [ "$(sha "$T/ffprobe.tgz")" = 0193bc86ec086edcb7c3198fe8aca944e4a5d748f63d2d1b4603b26892ebb628 ] || { rm -f "$T/ffprobe.tgz"; fail_out ffmpeg "the ffprobe download does not match its SHA-256"; }
     D="${K%-*}/${K#*-}"; tar -xzf "$T/ffprobe.tgz" -C "$T" "package/bin/$D/ffprobe" && mv "$T/package/bin/$D/ffprobe" "$T/ffprobe" && rm -rf "$T/package" "$T/ffprobe.tgz"
